@@ -3,20 +3,18 @@
 import TimelineItem from "@/components/ui/TimelineItem";
 import { hackathonJourney } from "@/data/journey";
 import { Terminal, Trophy, Zap, Layers } from "lucide-react";
-import { motion } from "framer-motion";
 
 export default function JourneySection() {
   return (
-    <section id="journey" className="py-16 md:py-20 px-6 md:px-12 border-b border-[var(--border)] bg-[var(--background)]">
+    <section id="journey" className="py-20 md:py-28 px-6 md:px-12 border-b border-[var(--border)] bg-[var(--background)]">
       <div className="max-w-7xl mx-auto">
         
         {/* Editorial Section Header */}
         <div className="mb-12 pb-6 border-b border-[var(--border)]">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div>
-              <span className="font-mono text-xs text-[var(--accent)] tracking-widest uppercase block mb-2 font-semibold flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent)]" />
-                MY JOURNEY / 04
+              <span className="font-mono text-xs text-[var(--accent)] tracking-widest uppercase block mb-2 font-semibold">
+                JOURNEY
               </span>
               <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-[var(--foreground)] uppercase tracking-tight">
                 THINGS I&apos;VE BUILT, COMPETED IN, AND LEARNED FROM<span className="text-[var(--accent)]">.</span>
@@ -38,26 +36,15 @@ export default function JourneySection() {
               <TimelineItem
                 key={entry.id}
                 item={entry}
-                index={index}
                 isLast={index === hackathonJourney.length - 1}
               />
             ))}
           </div>
 
           {/* Right Column: Editorial Dark Mindset Card & Insights */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-30px" }}
-            transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-4 space-y-5 sticky top-28"
-          >
+          <div className="lg:col-span-4 space-y-6 sticky top-28">
             {/* Dark Philosophy Card */}
-            <div className="bg-[var(--dark-surface)] text-white p-6 md:p-7 border border-slate-800 flex flex-col justify-between relative overflow-hidden shadow-md rounded-xs">
-              <div className="absolute top-0 right-0 p-4 opacity-10 font-mono text-7xl font-black text-white pointer-events-none select-none">
-                03
-              </div>
-
+            <div className="bg-[var(--dark-surface)] text-white p-6 md:p-7 border border-slate-800 flex flex-col justify-between relative overflow-hidden shadow-[var(--shadow-elevated)] rounded-xs">
               <div className="relative z-10 font-mono text-xs text-[var(--accent)] tracking-widest uppercase mb-4 flex items-center justify-between">
                 <span className="flex items-center gap-1.5">
                   <Terminal size={14} />
@@ -87,10 +74,10 @@ export default function JourneySection() {
               </div>
             </div>
 
-            {/* Key Insights List */}
-            <div className="bg-[var(--surface-alt)] border border-[var(--border)] p-5 space-y-3 font-mono text-xs">
+            {/* Key Insights List (Hairline Swiss list, no card box) */}
+            <div className="pt-4 border-t border-[var(--border)] space-y-3 font-mono text-xs">
               <span className="text-[var(--accent)] font-bold tracking-widest uppercase block mb-1">
-                // WHAT I&apos;VE LEARNED
+                WHAT I&apos;VE LEARNED
               </span>
 
               <div className="flex items-start gap-2.5">
@@ -115,7 +102,7 @@ export default function JourneySection() {
               </div>
             </div>
 
-          </motion.div>
+          </div>
 
         </div>
 

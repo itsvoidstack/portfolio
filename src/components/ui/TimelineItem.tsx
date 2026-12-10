@@ -1,8 +1,7 @@
 "use client";
 
 import { HackathonEntry } from "@/data/journey";
-import { Award, MapPin, Calendar, Users, Globe, ArrowUpRight } from "lucide-react";
-import { motion } from "framer-motion";
+import { Award, MapPin, Calendar, Users, Globe } from "lucide-react";
 
 interface TimelineItemProps {
   item: HackathonEntry;
@@ -10,13 +9,9 @@ interface TimelineItemProps {
   isLast?: boolean;
 }
 
-export default function TimelineItem({ item, index = 0, isLast = false }: TimelineItemProps) {
+export default function TimelineItem({ item, isLast = false }: TimelineItemProps) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-40px" }}
-      transition={{ duration: 0.5, delay: index * 0.12, ease: [0.16, 1, 0.3, 1] }}
+    <div
       className="relative pl-6 sm:pl-10 md:pl-12 pb-8 sm:pb-10 last:pb-0 group"
     >
       {/* Thin Vertical Timeline Line */}
@@ -28,26 +23,20 @@ export default function TimelineItem({ item, index = 0, isLast = false }: Timeli
       <div className="absolute left-0 sm:left-[8px] md:left-[11px] top-1 w-5 h-5 rounded-full border-2 border-[var(--border)] bg-[var(--background)] flex items-center justify-center group-hover:border-[var(--accent)] transition-all duration-300 z-10">
         <div
           className={`w-1.5 h-1.5 rounded-full ${
-            item.isPlacement ? "bg-[var(--accent)] animate-pulse" : "bg-emerald-500"
+            item.isPlacement ? "bg-[var(--accent)]" : "bg-[var(--foreground)]"
           }`}
         />
       </div>
 
-      {/* Rich Timeline Card */}
-      <div className="bg-[var(--surface-alt)] border border-[var(--border)] p-5 sm:p-6 md:p-7 rounded-xs hover:border-[var(--accent)]/60 transition-all duration-300 shadow-xs relative">
+      {/* Rich Timeline Entry */}
+      <div className="bg-[var(--surface-alt)] border border-[var(--border)] p-5 sm:p-6 md:p-7 rounded-xs hover:border-[var(--accent)]/60 transition-all duration-300 shadow-[var(--shadow-grounded)] relative">
         
         {/* Top Header */}
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--border-subtle)] pb-3 mb-4">
-          <div className="flex items-center gap-2.5">
-            <span className="font-mono text-xs text-[var(--accent)] font-bold tracking-widest uppercase">
-              ENTRY {item.number}
-            </span>
-            <span className="text-[var(--border)] font-mono text-xs">/</span>
-            <span className="font-mono text-xs text-[var(--muted)] uppercase tracking-wider flex items-center gap-1.5">
-              <Calendar size={12} className="text-[var(--accent)]" />
-              {item.dates}
-            </span>
-          </div>
+          <span className="font-mono text-xs text-[var(--muted)] uppercase tracking-wider flex items-center gap-1.5">
+            <Calendar size={12} className="text-[var(--accent)]" />
+            {item.dates}
+          </span>
 
           {/* Achievement Badge */}
           <span
@@ -56,7 +45,7 @@ export default function TimelineItem({ item, index = 0, isLast = false }: Timeli
                 ? "bg-amber-500/10 text-amber-600 border-amber-500/30"
                 : item.achievementBadge.includes("5TH")
                 ? "bg-blue-500/10 text-[var(--accent)] border-blue-500/30"
-                : "bg-emerald-500/10 text-emerald-600 border-emerald-500/30"
+                : "bg-[var(--surface)] text-[var(--foreground)] border-[var(--border)]"
             }`}
           >
             <Award size={13} />
@@ -82,7 +71,7 @@ export default function TimelineItem({ item, index = 0, isLast = false }: Timeli
             {item.format === "In-Person" ? (
               <MapPin size={12} className="text-[var(--accent)] shrink-0" />
             ) : (
-              <Globe size={12} className="text-emerald-500 shrink-0" />
+              <Globe size={12} className="text-[var(--accent)] shrink-0" />
             )}
             <span>
               {item.venue}
@@ -122,15 +111,14 @@ export default function TimelineItem({ item, index = 0, isLast = false }: Timeli
           <div className="mt-3 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-end">
             <a
               href={item.projectUrl}
-              className="inline-flex items-center gap-1.5 font-mono text-xs font-bold text-[var(--accent)] hover:underline uppercase tracking-wider"
+              className="inline-flex items-center font-mono text-xs font-bold text-[var(--accent)] hover:underline uppercase tracking-wider"
             >
-              <span>VIEW IN WORK</span>
-              <ArrowUpRight size={13} />
+              VIEW IN WORK
             </a>
           </div>
         )}
 
       </div>
-    </motion.div>
+    </div>
   );
 }

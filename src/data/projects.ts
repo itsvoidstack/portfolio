@@ -54,10 +54,10 @@ export const chroniqxProject: Project = {
   title: "CHRONIQX",
   subtitle: "MEDIA TRACKING PLATFORM",
   description:
-    "Full-stack media tracking platform with real-time activity, automated media tracking, and personalized libraries.",
+    "Full-stack media tracking platform with live activity, automated media tracking, and personalized libraries.",
   bullets: [
-    "Built and deployed a full-stack media tracking platform with real-time activity and personalized libraries.",
-    "Integrated external APIs and automated media tracking to create a seamless user experience.",
+    "Built and deployed a full-stack media tracking platform with live activity and personalized libraries.",
+    "Integrated external APIs and automated media tracking to create a cohesive user experience.",
   ],
   role: "Developer",
   category: "Media Tracking Platform",

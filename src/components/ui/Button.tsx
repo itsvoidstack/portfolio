@@ -15,7 +15,7 @@ export default function Button({
   href,
   variant = "primary",
   onClick,
-  showArrow = true,
+  showArrow = false,
   className = "",
 }: ButtonProps) {
   const baseClasses =
@@ -23,11 +23,11 @@ export default function Button({
 
   const variants = {
     primary:
-      "bg-[var(--foreground)] text-white hover:bg-[var(--accent)] border border-transparent shadow-xs",
+      "bg-[var(--foreground)] text-white hover:bg-[var(--accent)] border border-transparent shadow-[var(--shadow-grounded)]",
     outline:
       "border border-[var(--foreground)]/30 text-[var(--foreground)] hover:border-[var(--foreground)] hover:bg-[var(--foreground)] hover:text-[var(--background)]",
     secondary:
-      "bg-[var(--accent)] text-white hover:bg-[var(--accent-hover)] shadow-xs",
+      "bg-[var(--accent)] text-white hover:bg-[var(--accent-hover)] shadow-[var(--shadow-grounded)]",
   };
 
   const content = (

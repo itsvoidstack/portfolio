@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import SectionHeader from "@/components/ui/SectionHeader";
 import { detailedSkills, SkillItem } from "@/data/skills";
 import {
@@ -11,7 +11,6 @@ import {
   Terminal,
   Zap,
   Cpu,
-  Sparkles,
   Database,
   Cloud,
   GitBranch,
@@ -34,7 +33,6 @@ const iconMap: Record<string, React.ComponentType<{ size?: number; className?: s
   Terminal,
   Zap,
   Cpu,
-  Sparkles,
   Database,
   Cloud,
   GitBranch,
@@ -46,6 +44,15 @@ export default function SkillsSection() {
   const [speed, setSpeed] = useState<"slow" | "norm" | "fast">("norm");
   const [activeCategory, setActiveCategory] = useState<string>("all");
   const [selectedSkill, setSelectedSkill] = useState<SkillItem | null>(null);
+
+  useEffect(() => {
+    if (!selectedSkill) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSelectedSkill(null);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [selectedSkill]);
 
   // Split skills into row 1 and row 2 for dual marquee
   const half = Math.ceil(detailedSkills.length / 2);
@@ -76,7 +83,7 @@ export default function SkillsSection() {
     <section id="skills" className="py-24 px-4 sm:px-6 lg:px-12 border-b border-[var(--border)] bg-[var(--background)] relative overflow-hidden">
       <div className="max-w-7xl mx-auto">
         <SectionHeader
-          label="SKILLS / 02"
+          label="SKILLS"
           heading="MY ARSENAL"
           supporting="An interactive showcase of tools, frameworks, and technologies I use to build scalable, production-ready applications."
         />
@@ -195,13 +202,17 @@ export default function SkillsSection() {
       {/* Skill Detail Modal */}
       <AnimatePresence>
         {selectedSkill && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs">
+          <div
+            onClick={() => setSelectedSkill(null)}
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs"
+          >
             <motion.div
+              onClick={(e) => e.stopPropagation()}
               initial={{ opacity: 0, scale: 0.95, y: 10 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 10 }}
               transition={{ duration: 0.2 }}
-              className="relative w-full max-w-lg bg-[var(--surface)] border border-[var(--border)] p-6 sm:p-8 shadow-2xl flex flex-col justify-between"
+              className="relative w-full max-w-lg bg-[var(--surface)] border border-[var(--border)] p-6 sm:p-8 shadow-[var(--shadow-elevated)] flex flex-col justify-between"
             >
               {/* Close Button */}
               <button

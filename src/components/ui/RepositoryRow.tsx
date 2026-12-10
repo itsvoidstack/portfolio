@@ -1,8 +1,6 @@
 "use client";
 
 import { Project } from "@/data/projects";
-import { ArrowUpRight } from "lucide-react";
-import { motion } from "framer-motion";
 
 interface RepositoryRowProps {
   project: Project;
@@ -30,11 +28,7 @@ export default function RepositoryRow({ project, index }: RepositoryRowProps) {
   const rowNumber = (index + 1).toString().padStart(2, "0");
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 15 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-20px" }}
-      transition={{ duration: 0.4, delay: index * 0.06, ease: [0.16, 1, 0.3, 1] }}
+    <div
       className="group py-5 px-4 md:px-6 border-b border-[var(--border)] last:border-b-0 bg-[var(--surface)] hover:bg-[var(--surface-alt)] transition-colors duration-200 flex flex-col md:flex-row md:items-center justify-between gap-4"
     >
       {/* Left side: Index, Icon, Name, Description */}
@@ -63,11 +57,10 @@ export default function RepositoryRow({ project, index }: RepositoryRowProps) {
       {/* Right side: Tech Stack & GitHub Link */}
       <div className="flex flex-wrap items-center justify-between md:justify-end gap-4 md:gap-8 shrink-0 border-t md:border-t-0 border-[var(--border-subtle)] pt-3 md:pt-0">
         {/* Tech stack */}
-        <div className="font-mono text-[11px] text-[var(--muted)] flex items-center gap-1.5 flex-wrap">
+        <div className="font-mono text-[11px] text-[var(--muted)] flex items-center gap-2 flex-wrap">
           {project.stack.map((tech, idx) => (
             <span key={tech} className="text-[var(--muted)] group-hover:text-[var(--foreground)]/80 transition-colors">
-              {tech}
-              {idx < project.stack.length - 1 && <span className="ml-1.5 text-[var(--border)]">·</span>}
+              {tech}{idx < project.stack.length - 1 ? "," : ""}
             </span>
           ))}
         </div>
@@ -78,16 +71,12 @@ export default function RepositoryRow({ project, index }: RepositoryRowProps) {
             href={project.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 font-mono text-xs font-semibold text-[var(--muted)] group-hover:text-[var(--accent)] transition-colors shrink-0"
+            className="inline-flex items-center font-mono text-xs font-semibold text-[var(--muted)] group-hover:text-[var(--accent)] hover:underline transition-colors shrink-0"
           >
-            <span>GitHub</span>
-            <ArrowUpRight
-              size={14}
-              className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-            />
+            GitHub
           </a>
         )}
       </div>
-    </motion.div>
+    </div>
   );
 }

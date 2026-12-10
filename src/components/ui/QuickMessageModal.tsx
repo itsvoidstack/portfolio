@@ -45,13 +45,9 @@ export default function QuickMessageModal() {
         }}
         whileTap={{ scale: 0.95 }}
         aria-label="Open Quick Message Panel"
-        className="fixed bottom-6 right-6 z-40 flex items-center gap-2.5 px-4 py-3.5 bg-[var(--surface)] border border-[var(--border)] text-[var(--foreground)] font-mono text-xs font-semibold shadow-xl hover:border-[var(--accent)] hover:text-[var(--accent)] transition-all group cursor-pointer"
+        className="fixed bottom-6 right-6 z-40 flex items-center gap-2.5 px-4 py-3.5 bg-[var(--surface)] border border-[var(--border)] text-[var(--foreground)] font-mono text-xs font-semibold shadow-[var(--shadow-grounded)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-all group cursor-pointer"
       >
-        <span className="relative flex h-2.5 w-2.5">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--accent)] opacity-75" style={{ animationDuration: "2s" }} />
-          <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[var(--accent)] animate-pulse" />
-        </span>
-        <MessageSquare size={16} className="text-[var(--accent)] group-hover:scale-110 group-hover:rotate-12 transition-transform" />
+        <MessageSquare size={16} className="text-[var(--accent)] group-hover:scale-110 transition-transform" />
         <span className="uppercase tracking-wider">Quick Msg</span>
       </motion.button>
 
@@ -76,15 +72,11 @@ export default function QuickMessageModal() {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 15 }}
               transition={{ duration: 0.2, ease: "easeOut" }}
-              className="relative w-full max-w-md bg-[var(--surface)] border border-[var(--border)] p-6 sm:p-8 shadow-2xl z-10 my-auto"
+              className="relative w-full max-w-md bg-[var(--surface)] border border-[var(--border)] p-6 sm:p-8 shadow-[var(--shadow-elevated)] z-10 my-auto"
             >
               {/* Header */}
               <div className="flex items-start justify-between border-b border-[var(--border-subtle)] pb-4 mb-6">
                 <div>
-                  <div className="font-mono text-[10px] text-[var(--accent)] uppercase tracking-widest font-semibold flex items-center gap-1.5 mb-1">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent)]" />
-                    DIRECT INBOX
-                  </div>
                   <h3 className="font-display text-xl font-bold uppercase tracking-tight text-[var(--foreground)]">
                     Quick Message
                   </h3>

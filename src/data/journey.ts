@@ -75,7 +75,7 @@ export const hackathonJourney: HackathonEntry[] = [
     format: "Online",
     role: "Developer",
     teamInfo: "Solo / Lead Developer",
-    achievement: "Participant · Tessera AI Built",
+    achievement: "Participant — Tessera AI Built",
     achievementBadge: "48-HR ONLINE HACKATHON",
     isPlacement: false,
     description:

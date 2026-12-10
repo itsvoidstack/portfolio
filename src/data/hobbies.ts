@@ -33,7 +33,7 @@ export const hobbies: Hobby[] = [
     id: "cooking",
     number: "03",
     title: "COOKING",
-    description: "Cooking is instant feedback. You prep, timing matters, and the outcome is immediately real. It’s equal parts precise system and quick adjustments based on taste.",
+    description: "Cooking is instant feedback. You prep, timing matters, and the outcome is immediately tangible. It’s equal parts precise system and quick adjustments based on taste.",
     tag: "CRAFT",
     image: "/hobbies/cooking.jpg",
     accentColor: "#84cc16",

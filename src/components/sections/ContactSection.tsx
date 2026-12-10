@@ -1,12 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import Button from "@/components/ui/Button";
-import { Mail, Plus, ArrowUpRight } from "lucide-react";
-import { motion } from "framer-motion";
+import { Mail, Plus } from "lucide-react";
 import QuickMessageForm from "@/components/ui/QuickMessageForm";
-
-
 
 export default function ContactSection() {
   return (
@@ -16,21 +11,14 @@ export default function ContactSection() {
 
       <div className="max-w-7xl mx-auto relative z-10">
         
-        <div className="font-mono text-xs text-[var(--accent)] tracking-widest uppercase mb-4 flex items-center gap-2 font-semibold">
-          <span className="w-4 h-[1px] bg-[var(--accent)]" />
-          CONTACT / 06
+        <div className="font-mono text-xs text-[var(--accent)] tracking-widest uppercase mb-4 font-semibold">
+          CONTACT
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           
           {/* Left Column: Expressive Typography Heading & Primary CTA */}
-          <motion.div
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-30px" }}
-            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-7"
-          >
+          <div className="lg:col-span-7">
             <h2 className="font-display text-5xl sm:text-7xl font-black tracking-tighter text-[var(--foreground)] uppercase leading-[0.95] mb-6">
               LET&apos;S BUILD <br />
               <span className="relative text-[var(--accent)] inline-block">
@@ -56,21 +44,13 @@ export default function ContactSection() {
             </p>
 
             {/* Shared Quick Message Form Instance */}
-            <div className="bg-[var(--surface)] border border-[var(--border)] p-6 sm:p-8 shadow-xs max-w-xl mb-8">
+            <div className="bg-[var(--surface)] border border-[var(--border)] p-6 sm:p-8 shadow-[var(--shadow-grounded)] max-w-xl mb-8">
               <QuickMessageForm />
             </div>
-          </motion.div>
+          </div>
 
-
-
-          {/* Right Column: Direct Channels with Real Links */}
-          <motion.div
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-30px" }}
-            transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-5 bg-[var(--surface)] border border-[var(--border)] p-8 md:p-10 shadow-xs relative"
-          >
+          {/* Right Column: Direct Channels */}
+          <div className="lg:col-span-5 bg-[var(--surface)] border border-[var(--border)] p-8 md:p-10 shadow-[var(--shadow-grounded)] relative">
             <div className="flex items-center justify-between border-b border-[var(--border)] pb-4 mb-6">
               <span className="font-mono text-xs text-[var(--muted)] tracking-widest uppercase">
                 DIRECT CHANNELS
@@ -88,12 +68,11 @@ export default function ContactSection() {
                   <Mail size={16} className="text-[var(--accent)]" />
                   <div>
                     <span className="text-[var(--muted)] block text-[10px] uppercase">EMAIL</span>
-                    <span className="text-[var(--foreground)] font-semibold font-mono">
+                    <span className="text-[var(--foreground)] group-hover:text-[var(--accent)] transition-colors font-semibold font-mono">
                       shivamshah9811@gmail.com
                     </span>
                   </div>
                 </div>
-                <ArrowUpRight size={14} className="text-[var(--muted)] group-hover:text-[var(--accent)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
               </a>
 
               {/* GitHub Slot */}
@@ -109,12 +88,11 @@ export default function ContactSection() {
                   </svg>
                   <div>
                     <span className="text-[var(--muted)] block text-[10px] uppercase">GITHUB</span>
-                    <span className="text-[var(--foreground)] font-semibold font-mono">
+                    <span className="text-[var(--foreground)] group-hover:text-[var(--accent)] transition-colors font-semibold font-mono">
                       github.com/itsvoidstack
                     </span>
                   </div>
                 </div>
-                <ArrowUpRight size={14} className="text-[var(--muted)] group-hover:text-[var(--accent)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
               </a>
 
               {/* LinkedIn Slot */}
@@ -130,12 +108,11 @@ export default function ContactSection() {
                   </svg>
                   <div>
                     <span className="text-[var(--muted)] block text-[10px] uppercase">LINKEDIN</span>
-                    <span className="text-[var(--foreground)] font-semibold font-mono">
+                    <span className="text-[var(--foreground)] group-hover:text-[var(--accent)] transition-colors font-semibold font-mono">
                       linkedin.com/in/shivam-shah-ab0a51411
                     </span>
                   </div>
                 </div>
-                <ArrowUpRight size={14} className="text-[var(--muted)] group-hover:text-[var(--accent)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
               </a>
             </div>
 
@@ -144,7 +121,7 @@ export default function ContactSection() {
               <span>IDEAS → CODE → IMPACT</span>
               <span>2026 EDITION</span>
             </div>
-          </motion.div>
+          </div>
 
         </div>
       </div>

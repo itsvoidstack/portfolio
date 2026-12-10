@@ -3,7 +3,7 @@
 import { useRef } from "react";
 import Image from "next/image";
 import Button from "@/components/ui/Button";
-import { Sparkles, Plus } from "lucide-react";
+import { Plus } from "lucide-react";
 import { motion, useReducedMotion, useScroll, useTransform, Variants } from "framer-motion";
 
 const TAGLINE_TEXT = "STUDENT DEVELOPER & UI/UX & AI ENTHUSIAST";
@@ -78,9 +78,8 @@ export default function HeroSection() {
             >
               
               {/* Supporting Tagline */}
-              <motion.div variants={itemVariants} className="font-mono text-[11px] sm:text-xs text-[var(--accent)] tracking-widest uppercase mb-4 flex items-center gap-2 font-semibold min-h-[20px]">
-                <span className="w-2.5 h-2.5 rounded-full bg-[var(--accent)] animate-pulse shrink-0" />
-                <span>— {TAGLINE_TEXT}</span>
+              <motion.div variants={itemVariants} className="font-mono text-[11px] sm:text-xs text-[var(--accent)] tracking-widest uppercase mb-4 font-semibold min-h-[20px]">
+                <span>{TAGLINE_TEXT}</span>
               </motion.div>
 
               {/* Huge Expressive Display Identity with Floating Animation */}
@@ -115,10 +114,10 @@ export default function HeroSection() {
               {/* Dual CTAs */}
               <motion.div variants={itemVariants} className="flex flex-wrap items-center gap-4 mb-8">
                 <Button href="#work" variant="primary">
-                  VIEW MY WORK ↗
+                  VIEW MY WORK
                 </Button>
                 <Button href="#contact" variant="outline">
-                  LET&apos;S TALK →
+                  LET&apos;S TALK
                 </Button>
               </motion.div>
 
@@ -176,12 +175,12 @@ export default function HeroSection() {
                 CREATIVE <br /> DEVELOPER
               </div>
 
-              {/* Green Swoosh Star SVG with Rotation Scroll Transform */}
+              {/* Geometric Crosshair with Rotation Scroll Transform */}
               <motion.div
                 style={{ rotate: shouldReduceMotion ? 0 : starRotate }}
-                className="absolute top-10 right-28 z-20 text-lime-500 pointer-events-none hidden sm:block"
+                className="absolute top-10 right-28 z-20 text-[var(--accent)]/40 pointer-events-none hidden sm:block"
               >
-                <Sparkles size={44} strokeWidth={1.5} />
+                <Plus size={36} strokeWidth={1.5} />
               </motion.div>
 
               {/* Crosshair Decorative Icon */}
@@ -219,7 +218,7 @@ export default function HeroSection() {
             className="py-4 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-4 font-mono text-xs text-[var(--muted)] relative z-20 bg-[var(--background)]"
           >
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="w-1.5 h-1.5 bg-[var(--accent)]" />
               <span className="text-[var(--foreground)] font-semibold uppercase">
                 DEVELOPER & AI ENTHUSIAST
               </span>

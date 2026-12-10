@@ -1,23 +1,17 @@
 "use client";
 
 import { Project } from "@/data/projects";
-import { ArrowUpRight, CheckCircle2 } from "lucide-react";
-import { motion } from "framer-motion";
+import { CheckCircle2 } from "lucide-react";
 
 interface ProjectCardProps {
   project: Project;
   index?: number;
 }
 
-export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
+export default function ProjectCard({ project }: ProjectCardProps) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 25 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-30px" }}
-      transition={{ duration: 0.5, delay: index * 0.08, ease: [0.16, 1, 0.3, 1] }}
-      whileHover={{ y: -3 }}
-      className="group border border-[var(--border)] bg-[var(--surface)] p-6 md:p-7 hover:border-[var(--accent)] transition-all duration-300 flex flex-col justify-between h-full relative shadow-xs"
+    <div
+      className="group border border-[var(--border)] bg-[var(--surface)] p-6 md:p-7 hover:border-[var(--accent)] transition-all duration-300 flex flex-col justify-between h-full relative shadow-[var(--shadow-grounded)]"
     >
       <div>
         {/* Header Metadata */}
@@ -79,32 +73,24 @@ export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
               href={project.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-[var(--accent)] font-semibold group-hover:underline"
+              className="inline-flex items-center text-[var(--accent)] font-semibold group-hover:underline"
             >
               <span>VIEW PROJECT</span>
-              <ArrowUpRight
-                size={14}
-                className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              />
             </a>
           ) : project.githubUrl ? (
             <a
               href={project.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-[var(--accent)] font-semibold group-hover:underline"
+              className="inline-flex items-center text-[var(--accent)] font-semibold group-hover:underline"
             >
               <span>GITHUB</span>
-              <ArrowUpRight
-                size={14}
-                className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              />
             </a>
           ) : (
             <span className="text-[var(--muted)] text-[11px]">SLOT RESERVED</span>
           )}
         </div>
       </div>
-    </motion.div>
+    </div>
   );
 }

@@ -119,7 +119,7 @@ export default function HobbiesSection() {
           <div className="lg:col-span-6">
             <div className="flex items-center gap-2 font-mono text-xs text-[#6B7280] mb-3">
               <span className="w-3 h-0.5 bg-[#84cc16]"></span>
-              <span className="tracking-widest uppercase">HOBBIES / 06</span>
+              <span className="tracking-widest uppercase">HOBBIES</span>
             </div>
             <h2 className="font-display text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight leading-none uppercase text-[#0E131F]">
               THINGS I ENJOY<br />
@@ -135,7 +135,7 @@ export default function HobbiesSection() {
             </p>
             <p className="mt-3 font-semibold text-[#0E131F] flex items-center gap-1.5">
               <span className="w-2 h-0.5 bg-[#84cc16]"></span>
-              — SAME MINDSET. DIFFERENT PLAYGROUND.
+              SAME MINDSET APPLIED TO A DIFFERENT PLAYGROUND.
             </p>
           </div>
 

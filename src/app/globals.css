@@ -12,6 +12,9 @@
   --surface: #FFFFFF;
   --surface-alt: #F4F3EE;
   --dark-surface: #0F172A;
+  /* One directional top-left key light casting grounded bottom-right depth */
+  --shadow-grounded: 0 1px 2px rgba(15, 23, 42, 0.05), 4px 6px 16px -4px rgba(15, 23, 42, 0.08);
+  --shadow-elevated: 0 2px 4px rgba(15, 23, 42, 0.06), 8px 14px 28px -6px rgba(15, 23, 42, 0.14);
 }
 
 @theme inline {
