@@ -212,7 +212,7 @@ export default function SkillsSection() {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 10 }}
               transition={{ duration: 0.2 }}
-              className="relative w-full max-w-lg bg-[var(--surface)] border border-[var(--border)] p-6 sm:p-8 shadow-[var(--shadow-elevated)] flex flex-col justify-between"
+              className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto bg-[var(--surface)] border border-[var(--border)] p-6 sm:p-8 shadow-[var(--shadow-elevated)] flex flex-col justify-between"
             >
               {/* Close Button */}
               <button
