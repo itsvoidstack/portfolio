@@ -16,7 +16,7 @@ export default function JourneySection() {
               <span className="font-mono text-xs text-[var(--accent)] tracking-widest uppercase block mb-2 font-semibold">
                 JOURNEY
               </span>
-              <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-[var(--foreground)] uppercase tracking-tight">
+              <h2 className="font-display text-[length:var(--text-heading)] font-black text-[var(--foreground)] uppercase tracking-tight leading-[1.08]">
                 THINGS I&apos;VE BUILT, COMPETED IN, AND LEARNED FROM<span className="text-[var(--accent)]">.</span>
               </h2>
             </div>
@@ -54,7 +54,7 @@ export default function JourneySection() {
               </div>
 
               <div className="relative z-10 my-2 space-y-3">
-                <h3 className="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-white uppercase leading-snug">
+                <h3 className="font-display text-[length:var(--text-subhead)] font-extrabold tracking-tight text-white uppercase leading-snug">
                   BUILDING UNDER PRESSURE<span className="text-[var(--accent)]">.</span>
                 </h3>
                 <p className="text-xs font-sans text-slate-300 leading-relaxed">

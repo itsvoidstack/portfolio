@@ -15,6 +15,13 @@
   /* One directional top-left key light casting grounded bottom-right depth */
   --shadow-grounded: 0 1px 2px rgba(15, 23, 42, 0.05), 4px 6px 16px -4px rgba(15, 23, 42, 0.08);
   --shadow-elevated: 0 2px 4px rgba(15, 23, 42, 0.06), 8px 14px 28px -6px rgba(15, 23, 42, 0.14);
+  /* Golden Ratio (1.618) Typographic Scale — Base 1rem (16px) */
+  --text-micro: 0.6875rem;                                /* ~11px (16 / 1.618 ≈ 10-11px) */
+  --text-body: 1rem;                                      /* 16px */
+  --text-subhead: clamp(1.25rem, 1.05rem + 0.8vw, 1.618rem);  /* 1 × 1.618 = 1.618rem (~26px) */
+  --text-heading: clamp(2rem, 1.55rem + 1.8vw, 2.618rem);     /* 1.618² = 2.618rem (~42px) */
+  --text-display: clamp(2.618rem, 2rem + 2.8vw, 4.236rem);    /* 1.618³ = 4.236rem (~68px) */
+  --text-hero: clamp(3rem, 2.1rem + 3.8vw, 5.25rem);          /* Hero display scale */
 }
 
 @theme inline {

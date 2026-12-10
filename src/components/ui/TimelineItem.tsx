@@ -55,7 +55,7 @@ export default function TimelineItem({ item, isLast = false }: TimelineItemProps
 
         {/* Title & Event Subtitle */}
         <div className="mb-3">
-          <h3 className="font-display text-2xl sm:text-3xl font-black text-[var(--foreground)] uppercase tracking-tight mb-0.5">
+          <h3 className="font-display text-[length:var(--text-subhead)] font-black text-[var(--foreground)] uppercase tracking-tight mb-0.5">
             {item.title}
           </h3>
           {item.eventSubtitle && (

@@ -93,7 +93,7 @@ export default function HeroSection() {
                   stiffness: 220,
                   damping: 25,
                 }}
-                className="font-display text-5xl sm:text-7xl lg:text-8xl font-black tracking-tighter text-[var(--foreground)] leading-[0.88] uppercase mb-6 transform-gpu"
+                className="font-display text-[length:var(--text-hero)] font-black tracking-tighter text-[var(--foreground)] leading-[0.88] uppercase mb-6 transform-gpu"
               >
                 SHIVAM <br />
                 <span className="text-[var(--accent)]">SHAH</span>
@@ -101,11 +101,11 @@ export default function HeroSection() {
 
               {/* Supporting Copy */}
               <motion.div variants={itemVariants} className="space-y-3 max-w-md mb-8">
-                <p className="text-sm sm:text-base font-sans text-[var(--foreground)] leading-relaxed font-medium">
+                <p className="text-[length:var(--text-body)] font-sans text-[var(--foreground)] leading-relaxed font-medium">
                   Computer Science student developing an interest in artificial intelligence,
                   full-stack development, and creating impactful digital products.
                 </p>
-                <p className="text-xs sm:text-sm font-sans text-[var(--muted)] leading-relaxed">
+                <p className="text-sm font-sans text-[var(--muted)] leading-relaxed">
                   I learn best by building — experimenting with ideas, turning them into practical
                   applications, and exploring technologies that challenge the way I think.
                 </p>
@@ -154,7 +154,7 @@ export default function HeroSection() {
                   className="transform-gpu"
                 >
                   {/* Grey Display Heading */}
-                  <h2 className="font-display text-5xl sm:text-6xl lg:text-7xl font-black text-slate-600/90 tracking-tighter uppercase leading-[0.9]">
+                  <h2 className="font-display text-[length:var(--text-display)] font-black text-slate-600/90 tracking-tighter uppercase leading-[0.9]">
                     BUILD YOUR <br />
                     IMAGINATION
                   </h2>

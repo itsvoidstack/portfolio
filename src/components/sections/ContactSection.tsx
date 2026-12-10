@@ -19,7 +19,7 @@ export default function ContactSection() {
           
           {/* Left Column: Expressive Typography Heading & Primary CTA */}
           <div className="lg:col-span-7">
-            <h2 className="font-display text-5xl sm:text-7xl font-black tracking-tighter text-[var(--foreground)] uppercase leading-[0.95] mb-6">
+            <h2 className="font-display text-[length:var(--text-display)] font-black tracking-tighter text-[var(--foreground)] uppercase leading-[0.95] mb-6">
               LET&apos;S BUILD <br />
               <span className="relative text-[var(--accent)] inline-block">
                 SOMETHING.
@@ -39,7 +39,7 @@ export default function ContactSection() {
               </span>
             </h2>
 
-            <p className="text-base sm:text-lg font-sans text-[var(--muted)] max-w-lg mb-8 leading-relaxed">
+            <p className="text-[length:var(--text-body)] font-sans text-[var(--muted)] max-w-lg mb-8 leading-relaxed">
               Have an idea, project, or just want to talk? Send a direct message below.
             </p>
 

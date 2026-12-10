@@ -79,7 +79,7 @@ export default function FeaturedProject({
             )}
 
             {/* Project Title */}
-            <h3 className="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-[var(--foreground)] uppercase tracking-tight mb-4">
+            <h3 className="font-display text-[length:var(--text-heading)] font-black text-[var(--foreground)] uppercase tracking-tight leading-[1.08] mb-4">
               {project.title}
             </h3>
 
@@ -91,7 +91,7 @@ export default function FeaturedProject({
             )}
 
             {/* Project Description */}
-            <p className="font-sans text-sm md:text-base text-[var(--foreground)]/80 leading-relaxed mb-6">
+            <p className="font-sans text-[length:var(--text-body)] text-[var(--foreground)]/80 leading-relaxed mb-6">
               {project.description}
             </p>
 

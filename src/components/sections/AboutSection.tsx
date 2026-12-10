@@ -23,7 +23,7 @@ export default function AboutSection() {
           {/* Main Statement */}
           <div className="lg:col-span-6 flex flex-col justify-between">
             <div>
-              <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-[var(--foreground)] uppercase leading-[1.05] tracking-tight mb-8">
+              <h2 className="font-display text-[length:var(--text-heading)] font-black text-[var(--foreground)] uppercase leading-[1.08] tracking-tight mb-8">
                 I LIKE TURNING IDEAS INTO{" "}
                 <span className="text-[var(--accent)]">THINGS</span>
                 <br className="hidden sm:block" />
@@ -53,11 +53,11 @@ export default function AboutSection() {
           {/* Supporting Copy & Quote */}
           <div className="lg:col-span-6 flex flex-col justify-between space-y-8 pl-0 lg:pl-10 border-l-0 lg:border-l border-[var(--border-subtle)]">
             <div className="space-y-6">
-              <p className="font-sans text-lg sm:text-xl font-medium text-[var(--foreground)] leading-relaxed">
+              <p className="font-sans text-[length:var(--text-subhead)] font-medium text-[var(--foreground)] leading-snug">
                 Computer Science student developing an interest in artificial intelligence, full-stack development, and creating impactful digital products.
               </p>
 
-              <p className="font-sans text-base text-[var(--muted)] leading-relaxed">
+              <p className="font-sans text-[length:var(--text-body)] text-[var(--muted)] leading-relaxed">
                 I learn best by building — experimenting with ideas, turning them into practical applications, and exploring technologies that challenge the way I think.
               </p>
             </div>

@@ -121,7 +121,7 @@ export default function HobbiesSection() {
               <span className="w-3 h-0.5 bg-[#84cc16]"></span>
               <span className="tracking-widest uppercase">HOBBIES</span>
             </div>
-            <h2 className="font-display text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight leading-none uppercase text-[#0E131F]">
+            <h2 className="font-display text-[length:var(--text-display)] font-black tracking-tight leading-none uppercase text-[#0E131F]">
               THINGS I ENJOY<br />
               BEYOND CODE
               <span className="inline-block w-3 h-3 md:w-4 md:h-4 bg-[#84cc16] ml-1"></span>
@@ -250,7 +250,7 @@ export default function HobbiesSection() {
                     </div>
 
                     {/* Title */}
-                    <h3 className="font-display text-2xl sm:text-3xl font-black uppercase text-[#0E131F] tracking-tight mb-3 leading-none">
+                    <h3 className="font-display text-[length:var(--text-subhead)] font-black uppercase text-[#0E131F] tracking-tight mb-3 leading-none">
                       {hobby.title}
                     </h3>
 

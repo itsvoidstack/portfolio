@@ -18,7 +18,7 @@ export default function WorkSection() {
               <span className="font-mono text-xs text-[var(--accent)] tracking-widest uppercase block mb-2 font-semibold">
                 WORK
               </span>
-              <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-[var(--foreground)] uppercase tracking-tight">
+              <h2 className="font-display text-[length:var(--text-heading)] font-black text-[var(--foreground)] uppercase tracking-tight leading-[1.08]">
                 SELECTED WORK
               </h2>
             </div>
@@ -58,7 +58,7 @@ export default function WorkSection() {
               <span className="font-mono text-xs text-[var(--accent)] tracking-widest uppercase block mb-1 font-semibold">
                 ARCHIVE
               </span>
-              <h3 className="font-display text-3xl font-black uppercase text-[var(--foreground)] tracking-tight">
+              <h3 className="font-display text-[length:var(--text-subhead)] font-black uppercase text-[var(--foreground)] tracking-tight">
                 Repositories
               </h3>
             </div>
